@@ -11,4 +11,4 @@ function removeActive() {
     cards.forEach((card)=>{
         card.classList.remove('active');
     })
-}
+}  ;
